@@ -32,7 +32,7 @@ int main() {
     cout << map[i] << endl;
     }
     
-    cout << "What Operation Do You Choose?";
+    cout << "Please Choose an Operation?";
     cin >> answer;
 
      getNumbers(x, y);
@@ -53,7 +53,7 @@ int main() {
             cout << "Error: Division by zero!" << endl;
     }
     else {
-        cout << "Invalid operation!" << endl;
+        cout << "Invalid Operation!" << endl;
     }
 
     cout << "Press Enter to exit...";
